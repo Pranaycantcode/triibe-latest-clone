@@ -194,17 +194,14 @@ export default function LoginPage() {
           className="inline-block transition-transform hover:scale-105"
         >
           <Image
-            src="/images/home/header1.png"
+            src="/images/TRIIBELOGOS/TRIIBE NAME.png"
             alt="TRIIBE"
-            width={64}
-            height={64}
+            width={180}
+            height={60}
             priority
-            className="w-12 h-auto mx-auto"
+            className="w-28 sm:w-32 h-auto mx-auto"
           />
         </Link>
-        <h1 className="mt-4 text-2xl font-bold tracking-tight text-[#002c19]">
-          Sign in to TRIIBE
-        </h1>
         <p className="mt-1 text-sm text-[#002c19]/70">
           Access your member dashboard, grants, and calendar
         </p>
