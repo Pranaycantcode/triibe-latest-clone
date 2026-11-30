@@ -1,5 +1,6 @@
 "use client";
 
+import { usePathname } from "next/navigation";
 import CTASection from "@/components/cta";
 
 const footerColumns = [
@@ -16,6 +17,7 @@ const footerColumns = [
     links: [
       { label: "Team", href: "/about" },
       { label: "Fellows", href: "/100" },
+      { label: "Ventures", href: "/ventures" },
       /* { label: "Privacy policy", href: "/index/privacy" }, */
     ],
   },
@@ -34,6 +36,9 @@ const footerColumns = [
 ];
 
 export default function Footer() {
+  const pathname = usePathname();
+  const isVenturesPage = pathname?.replace(/\/$/, "") === "/ventures";
+
   return (
     <>
       <CTASection />
@@ -46,7 +51,7 @@ export default function Footer() {
                 TRIIBE
               </h2>
               <p className="font-normal text-[#002c19]/80 text-sm tracking-[0] leading-[22.8px]">
-                Backing the top 1% of nonprofit founders under 30
+                Backing nonprofit founders under 30
               </p>
             </div>
 
@@ -56,19 +61,21 @@ export default function Footer() {
                   {column.title}
                 </h3>
                 <nav className="flex flex-col items-start gap-2">
-                  {column.links.map((link, linkIndex) => (
-                    <a
-                      key={linkIndex}
-                      href={link.href}
-                      {...(link.target && {
-                        target: link.target,
-                        rel: "noopener noreferrer",
-                      })}
-                      className="font-normal text-[#002c19]/80 text-sm tracking-[0] leading-5 hover:text-black transition-colors"
-                    >
-                      {link.label}
-                    </a>
-                  ))}
+                  {column.links
+                    .filter((link) => !(isVenturesPage && link.href === "/ventures"))
+                    .map((link, linkIndex) => (
+                      <a
+                        key={linkIndex}
+                        href={link.href}
+                        {...(link.target && {
+                          target: link.target,
+                          rel: "noopener noreferrer",
+                        })}
+                        className="font-normal text-[#002c19]/80 text-sm tracking-[0] leading-5 hover:text-black transition-colors"
+                      >
+                        {link.label}
+                      </a>
+                    ))}
                 </nav>
               </div>
             ))}
