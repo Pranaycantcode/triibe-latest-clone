@@ -3,11 +3,11 @@ import React from "react";
 const tools = [
   {
     name: "Purposefy",
-    category: "Nonprofit Hiring & Teams",
+    category: "Impact & SROI Assessment",
     description:
-      "Connect with mission-driven talent, volunteers, and purpose-led operators.",
+      "Measure your Social Return on Investment (SROI) by quantifying the real social, environmental, and economic value created per dollar invested.",
     url: "https://purposefy.ai/",
-    cta: "Explore Roles",
+    cta: "Assess SROI",
   },
   {
     name: "Terra.do",
@@ -32,6 +32,14 @@ const tools = [
       "Discounted nonprofit software licenses, hardware, and operational tools.",
     url: "https://techsoup.org",
     cta: "Claim Discounts",
+  },
+  {
+    name: "Taproot",
+    category: "Skilled Volunteering & Pro Bono",
+    description:
+      "Connect with vetted, skilled volunteers for free pro bono support across strategy, marketing, finance, HR, and tech via Taproot Plus.",
+    url: "https://taprootfoundation.org/taproot-plus",
+    cta: "Source Volunteers",
   },
 ];
 
