@@ -98,9 +98,9 @@ export default function ProgramOverviewTest() {
                 <h3 className="text-sm sm:text-[17px] md:text-lg font-medium mb-4 max-w-xl mx-auto md:mx-0 leading-relaxed tracking-[0.01em]">
                   <p>
                     Our 2025 fellows spanned 23 countries, represented 653 years
-                    of nonprofit leadership, and
+                    of nonprofit leadership,
                   </p>{" "}
-                  collectively raised $15.5M.
+                  and collectively raised $15.5M.
                 </h3>
 
                 <div className="text-sm sm:text-[17px] md:text-lg font-medium flex flex-col gap-1 tracking-[0.01em] max-w-xl mx-auto md:mx-0">
