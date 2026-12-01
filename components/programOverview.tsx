@@ -13,11 +13,14 @@ export default function ProgramOverviewTest() {
         <section className="pt-14 pb-12 px-4 md:px-12 lg:px-24 bg-white">
           <div className="max-w-[1200px] mx-auto text-center text-[#002c19]">
             <div className="w-full max-w-[1450px] mx-auto px-4 sm:px-6 flex flex-col items-center text-center">
-              <h2 className="text-2xl sm:text-4xl md:text-[52px] lg:text-[54px] font-bold tracking-[0.015em] mb-0 md:whitespace-nowrap text-center leading-tight">
-                The next gen will inherit the world's problems.
+              <h2 className="text-xl sm:text-2xl md:text-3xl lg:text-[38px] font-bold tracking-tight mb-1 lg:whitespace-nowrap text-center leading-tight">
+                Our mission is to embed philanthropic values in future
+                generations
               </h2>
-              <h2 className="text-2xl sm:text-4xl md:text-[52px] lg:text-[54px] font-bold tracking-[0.015em] mb-6 md:whitespace-nowrap text-center leading-tight">
-                We back the leaders already solving them.
+              <h2 className="text-xl sm:text-2xl md:text-3xl lg:text-[38px] font-bold tracking-tight mb-6 text-center leading-tight">
+                To do so, we back the leading
+                <br />
+                philentrepreneurs of each generation
               </h2>
             </div>
 
@@ -29,22 +32,22 @@ export default function ProgramOverviewTest() {
           </div>
         </section>
 
-        <section className="flex flex-col items-center px-4 sm:px-6 md:px-12 lg:px-20 pt-10 pb-20 w-full max-w-[1300px] mx-auto bg-white">
-          <div className="grid md:grid-cols-3 gap-6 lg:gap-8 w-full items-stretch">
-            <div className="border border-[#002c19] px-6 py-8 md:px-7 md:py-10 flex items-center justify-center rounded-2xl bg-[#002c19] shadow-sm transition-all duration-300 hover:shadow-md">
-              <h4 className="text-2xl font-bold text-center text-white">
+        <section className="flex flex-col items-center px-4 sm:px-6 md:px-12 lg:px-20 pt-10 pb-20 w-full max-w-[1000px] mx-auto bg-white">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-10 w-full items-stretch">
+            <div className="border border-[#002c19] px-6 py-7 flex items-center justify-center rounded-2xl bg-[#002c19] shadow-sm transition-all duration-300 hover:shadow-md">
+              <h4 className="text-xl font-bold text-center text-white whitespace-nowrap">
                 Direct funding
               </h4>
             </div>
 
-            <div className="border border-[#002c19] px-6 py-8 md:px-7 md:py-10 flex items-center justify-center rounded-2xl bg-[#002c19] shadow-sm transition-all duration-300 hover:shadow-md">
-              <h4 className="text-2xl font-bold text-center text-white">
+            <div className="border border-[#002c19] px-6 py-7 flex items-center justify-center rounded-2xl bg-[#002c19] shadow-sm transition-all duration-300 hover:shadow-md">
+              <h4 className="text-xl font-bold text-center text-white whitespace-nowrap">
                 Operational support
               </h4>
             </div>
 
-            <div className="border border-[#002c19] px-6 py-8 md:px-7 md:py-10 flex items-center justify-center rounded-2xl bg-[#002c19] shadow-sm transition-all duration-300 hover:shadow-md">
-              <h4 className="text-2xl font-bold text-center text-white">
+            <div className="border border-[#002c19] px-6 py-7 flex items-center justify-center rounded-2xl bg-[#002c19] shadow-sm transition-all duration-300 hover:shadow-md">
+              <h4 className="text-xl font-bold text-center text-white whitespace-nowrap">
                 Peer visibility
               </h4>
             </div>
@@ -88,24 +91,26 @@ export default function ProgramOverviewTest() {
 
               <div className="flex-1 text-center md:text-left flex flex-col justify-center w-full px-4 sm:px-0">
                 <h3 className="text-sm sm:text-[17px] md:text-lg font-medium mb-4 max-w-xl mx-auto md:mx-0 leading-relaxed tracking-[0.01em]">
-                  Our annual index features 100 fellows spanning 23{" "}
-                  <br className="hidden sm:inline" />
-                  countries, who have led their nonprofits for an average of 6.5
-                  years and together raised $15.5M in 2025.
+                  Each year, we curate an index of nonprofit founders under 30
+                  called the TRIIBE I00.
+                </h3>
+
+                <h3 className="text-sm sm:text-[17px] md:text-lg font-medium mb-4 max-w-xl mx-auto md:mx-0 leading-relaxed tracking-[0.01em]">
+                  <p>
+                    Our 2025 fellows spanned 23 countries, represented 653 years
+                    of nonprofit leadership, and
+                  </p>{" "}
+                  collectively raised $15.5M.
                 </h3>
 
                 <div className="text-sm sm:text-[17px] md:text-lg font-medium flex flex-col gap-1 tracking-[0.01em] max-w-xl mx-auto md:mx-0">
-                  <p className="sm:whitespace-nowrap">
-                    Measured by Purposefy, every dollar donated to these
-                  </p>
-                  <p className="sm:whitespace-nowrap">
-                    next-gen philentrepreneurs yields $3.60 in social return.
-                  </p>
+                  Measured by Purposefy, every dollar donated yields $3.60 in
+                  social return.
                 </div>
               </div>
             </div>
 
-            <div className="w-full my-4 bg-[#002C19] rounded-2xl p-6 sm:p-10 flex flex-col items-center">
+            <div className="w-full mt-2 mb-0 bg-[#002C19] rounded-2xl p-6 sm:p-10 flex flex-col items-center">
               <p className="text-xs sm:text-lg font-medium text-white/75 mb-3 text-center tracking-[0.015em]">
                 Click on a dot to meet the fellows in that region
               </p>
@@ -130,7 +135,7 @@ export default function ProgramOverviewTest() {
           </div>
         </section>
 
-        <section className="pt-6 md:pt-8 pb-16 px-4 md:px-25 lg:px-[200px] bg-white w-full">
+        <section className="pt-0 md:pt-0 pb-16 px-4 md:px-25 lg:px-[200px] bg-white w-full">
           <div className="max-w-[1200px] mx-auto text-center text-[#002c19]">
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-stretch">
               <div className="border border-[#002c19] rounded-2xl p-8 md:p-10 flex flex-col justify-between items-center h-full">
