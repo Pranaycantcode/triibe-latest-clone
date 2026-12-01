@@ -225,7 +225,7 @@ const EventsPage = () => {
             </div>
           </div>
 
-          <div className="mt-12 flex justify-center">
+          {/* <div className="mt-12 flex justify-center">
             <div className="relative w-full max-w-2xl aspect-video rounded-2xl overflow-hidden shadow-2xl">
               <iframe
                 src="https://www.youtube.com/embed/LFz4qnhMj74?autoplay=1&mute=1&rel=0"
@@ -236,7 +236,7 @@ const EventsPage = () => {
                 allowFullScreen
               />
             </div>
-          </div>
+          </div> */}
         </div>
       </section>
 
