@@ -4,7 +4,7 @@ import Header from "@/components/header";
 import Footer from "@/components/footer";
 import prisma from "@/lib/prisma";
 import { getSession } from "@/lib/session";
-import { logoutAction } from "@/app/actions/auth";
+import { logoutAction, updateUserNameAction } from "@/app/actions/auth";
 import { UpcomingSchedule } from "@/components/dashboard/UpcomingSchedule";
 import { PartnerTools } from "@/components/dashboard/PartnerTools";
 
@@ -45,14 +45,6 @@ export default async function MyTriibePage() {
               Welcome{session.name ? "," : ""}
               {session.name && <span className="block">{session.name}</span>}
             </h1>
-            {/*
-            <p className="text-[#002c19]/80 text-base md:text-lg mt-2 font-normal">
-              Signed in as{" "}
-              <span className="font-semibold text-[#002c19]">
-                {session.email}
-              </span>
-            </p>
-            */}
           </div>
 
           <div className="flex items-center gap-3">
@@ -76,6 +68,40 @@ export default async function MyTriibePage() {
 
       <div className="w-full px-4 md:px-25 lg:px-50 py-12 space-y-16">
         <div className="w-full max-w-[1200px] mx-auto space-y-16">
+          {!session.name && (
+            <section>
+              <form
+                action={updateUserNameAction}
+                className="bg-[#3036410D] border border-gray-200 rounded-2xl p-6 md:p-8 flex flex-col md:flex-row md:items-center justify-between gap-4"
+              >
+                <div>
+                  <p className="text-lg font-semibold text-[#002c19]">
+                    Personalize your Member Hub
+                  </p>
+                  <p className="text-sm text-[#002c19]/80 mt-1">
+                    Add your name so we know what to call you across TRIIBE.
+                  </p>
+                </div>
+
+                <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+                  <input
+                    type="text"
+                    name="name"
+                    placeholder="Enter your full name"
+                    required
+                    className="h-[44px] min-w-[240px] px-4 rounded-sm bg-white border border-gray-300 text-sm text-[#002c19] placeholder:text-gray-400 focus:outline-none focus:border-[#002c19]"
+                  />
+                  <button
+                    type="submit"
+                    className="h-[44px] px-6 rounded-sm bg-[#002c19] text-white hover:bg-[#1C5945] transition-colors text-sm font-medium whitespace-nowrap cursor-pointer"
+                  >
+                    Save Name
+                  </button>
+                </div>
+              </form>
+            </section>
+          )}
+
           <section className="transition-all duration-300 hover:scale-[1.01]">
             <div className="bg-white border border-gray-200 rounded-3xl p-8 md:p-12 shadow-sm flex flex-col md:flex-row items-center justify-between gap-6">
               <div>
