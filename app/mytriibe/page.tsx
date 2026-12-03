@@ -42,7 +42,7 @@ export default async function MyTriibePage() {
               </span>
             </div>
             <h1 className="text-3xl md:text-5xl font-bold text-[#002c19] tracking-tight">
-              Welcome back{session.name ? "," : ""}
+              Welcome{session.name ? "," : ""}
               {session.name && <span className="block">{session.name}</span>}
             </h1>
             {/*
