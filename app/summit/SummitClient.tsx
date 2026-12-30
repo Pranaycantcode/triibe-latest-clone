@@ -535,7 +535,10 @@ const SummitPage = () => {
             Tickets & Registration
           </h2>
           <div className="w-full min-h-[600px]">
-            {createElement("givebutter-widget", { id: "LWkRO3" })}
+            {createElement("lockerverse-tickets", {
+              widget: "triibe-next-gen-summit-2027",
+              test: true,
+            })}
           </div>
         </div>
       </section>
@@ -599,7 +602,7 @@ const SummitPage = () => {
       </section>
 
       <Script
-        src="https://widgets.givebutter.com/latest.umd.cjs?acct=xLAdgtMt2xZoh67c&p=other"
+        src="https://portal.lockerverse.com/embed/tickets.js"
         strategy="lazyOnload"
       />
 
